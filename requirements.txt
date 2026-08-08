@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+rootutils
+
+-e geo_accel_energy_reg
